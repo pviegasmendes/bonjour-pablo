@@ -1,0 +1,224 @@
+<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Bonjour · Francés A1</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f8f9fd;color:#16284b;font:16px system-ui}header,nav,.row,.line{display:flex;align-items:center;gap:16px}header{height:78px;padding:0 5%;background:white;border-bottom:1px solid #dde4ef;justify-content:space-between}b.logo{font:bold italic 32px Georgia;color:#204aba}b.logo:after{content:'.';color:#ff704f}button,input{font:inherit;color:inherit;border:0;border-radius:11px;padding:13px;background:white}button{cursor:pointer;font-weight:600}button:hover{background:#eef4ff;color:#194bd4}nav button{border-radius:0;height:77px;color:#62708a}nav .on{color:#214fff;border-bottom:3px solid}#avatar{background:#e6ebff;color:#274abe;border-radius:50%;padding:11px 16px;font-weight:bold}main{max-width:1260px;padding:34px 4%;margin:auto;display:grid;grid-template-columns:290px 1fr;gap:34px}aside,article{background:white;border:1px solid #e1e6f0;border-radius:20px;padding:24px}aside{align-self:start;padding:20px 14px}h2,h3,p{margin:0 0 15px}h2{font-size:22px}p{line-height:1.65}small,label{color:#62718b;font-size:14px}.line{justify-content:space-between}.meter{height:7px;background:#edf0fa;border-radius:9px;margin:14px 0 25px;overflow:hidden}.meter div{height:100%;background:#305bfa}aside button{width:100%;text-align:left;font-size:14px}aside .on,.chip{background:#eaf0ff;color:#214ed8}.unit{margin:4px 0;display:flex;align-items:center;gap:10px}.unit i{background:#f2f4fa;font-style:normal;padding:7px;border-radius:8px;color:#61718e}.unit span{margin-left:auto}.sub{padding:11px 6px 11px 15px;font-weight:500;color:#576581}.hero{background:#dcecff;position:relative;overflow:hidden;border-radius:22px;padding:34px;margin-bottom:24px;min-height:235px;display:flex;flex-direction:column;justify-content:center}.hero svg{position:absolute;bottom:0;right:0;width:49%;max-height:100%}.hero div{position:relative;width:65%}h1{font: bold clamp(34px,3.6vw,53px)/1.04 Georgia;margin:19px 0;letter-spacing:-1.5px}.tag{font-size:12px;font-weight:750;color:#204bbe;letter-spacing:1.6px}.primary,.primary:hover,.active i{background:#2853e6;color:white}.primary:hover{background:#183abc}.primary{padding:14px 22px}.sound{background:#edf2ff;color:#2754df;border-radius:50%;padding:11px;display:grid;place-items:center}.row{padding:16px 0;border-top:1px solid #edf0f6}.row strong{font-size:18px;display:block;margin-bottom:3px}.row small{font-size:15px}.note{background:#fff6df;padding:17px;border-radius:13px;margin:18px 0;line-height:1.55}.choice,input,textarea{width:100%;border:1px solid #d6deed;margin:5px 0;text-align:left}textarea{padding:14px;font:inherit;border-radius:10px;min-height:120px}#feedback{margin:16px 0;color:#95351b}section{min-width:0}article+article{margin-top:16px}#warning{color:#a43d1f} @media(min-width:851px){aside.open #units{display:none}}@media(max-width:850px){main{display:flex;flex-direction:column;gap:18px;padding:18px 4%}aside,section{width:100%}aside{padding:14px}aside .meter{margin-bottom:0}#units{display:none}aside.open #units{display:block}header{flex-wrap:wrap;height:auto;padding-top:12px;gap:4px}nav{order:3;width:100%;justify-content:space-between;gap:0}nav button{height:auto;font-size:14px;padding:12px 5px}.hero{padding:20px;min-height:205px}.hero svg{width:54%;right:-7%}article{padding:16px}.line{gap:5px}button{font-size:14px}}
+</style><header><b class=logo>Bonjour</b><nav></nav><span id=avatar>P</span></header><main><aside></aside><section></section></main><center id=warning></center><script>
+const lessons=`Saludos y despedidas|Usá bonjour durante el día y bonsoir al llegar por la tarde o noche. Salut es informal. La j de bonjour suena como la y de «yo» en parte del Río de la Plata.|Bonjour, madame !|¡Buenos días, señora!|Salut, Paul !|¡Hola, Paul!|Bonsoir, monsieur.|Buenas noches, señor (al llegar).|Au revoir !|¡Hasta luego!|Saludá a un huésped al anochecer y despedite.
+Presentarse|Je m’appelle significa «me llamo». Usá vous con desconocidos y tu entre amigos. En vous appelez, uní la s con la vocal siguiente como una z sonora.|Comment vous appelez-vous ?|¿Cómo se llama?|Je m’appelle Pablo.|Me llamo Pablo.|Et toi ?|¿Y vos?|Enchanté !|¡Encantado!|Presentate y preguntale su nombre a otra persona.
+El alfabeto y el contacto|A B C D E F G H I J K L M N O P Q R S T U V W X Y Z. Atención a G (gé) y J (ji). Para el correo, @ se dice arobase y el punto, point.|Vous pouvez épeler ?|¿Puede deletrear?|P, A, B, L, O.|P, A, B, L, O.|Voici mon adresse mail.|Esta es mi dirección de correo.|Répétez, s’il vous plaît.|Repita, por favor.|Deletreá tu apellido y dictá tu correo.
+Origen e idiomas|Être (ser o estar) cambia con la persona. Je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Para ciudades usá à, para países femeninos en y masculinos que empiezan por consonante au.|Je suis argentin.|Soy argentino.|J’habite au Portugal.|Vivo en Portugal.|Elle est en France.|Ella está en Francia.|Vous parlez français ?|¿Habla francés?|Decí tu nacionalidad, residencia e idiomas.
+Números y edad|0–10 se dicen zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix. Luego onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt. Avoir expresa edad. J’ai, tu as, il a, nous avons, vous avez, ils ont.|Quel âge as-tu ?|¿Qué edad tenés?|J’ai vingt ans.|Tengo veinte años.|Il a deux enfants.|Él tiene dos hijos.|Nous avons seize chambres.|Tenemos dieciséis habitaciones.|Contá hasta veinte y preguntá la edad.
+La familia|Mon, ma y mes significan «mi» o «mis» según lo poseído. Con tu y él se usan ton/ta/tes y son/sa/ses. Antes de una vocal usá mon incluso en femenino, como mon amie.|Voici ma sœur.|Esta es mi hermana.|Mon père est portugais.|Mi padre es portugués.|Ses parents habitent ici.|Sus padres viven acá.|C’est ton frère ?|¿Es tu hermano?|Presentá a dos familiares reales o imaginarios.
+Describir personas|En general se agrega e para el femenino y s para el plural. Los adjetivos de color suelen ir después del nombre. Petit y grand suelen ir antes.|Il est grand.|Él es alto.|Elle est petite.|Ella es baja.|Ils sont gentils.|Ellos son amables.|Elle a les yeux bleus.|Ella tiene los ojos azules.|Describí a alguien por su aspecto y carácter.
+Profesiones y trabajo|Después de être, la profesión suele ir sin artículo. Para los verbos regulares en -er como travailler, quitá -er y añadí -e, -es, -e, -ons, -ez, -ent.|Je suis réceptionniste.|Soy recepcionista.|Je travaille dans un hôtel.|Trabajo en un hotel.|Où travaillez-vous ?|¿Dónde trabaja?|Nous parlons anglais.|Hablamos inglés.|Presentate en una entrevista breve.
+Días y fechas|Lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Le lundi indica todos los lunes. Los meses son janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre. Solo el día uno usa premier.|On est quel jour ?|¿Qué día es hoy?|Nous sommes lundi.|Es lunes.|C’est le premier mai.|Es el primero de mayo.|Je pars le trois juin.|Me voy el tres de junio.|Decí la fecha de hoy y tu cumpleaños.
+La hora|Quelle heure est-il pregunta la hora actual. À quelle heure pregunta a qué hora ocurre algo. Usá une heure en singular y deux heures en plural.|Il est midi.|Es mediodía.|Il est sept heures et demie.|Son las siete y media.|Il est huit heures moins le quart.|Son las ocho menos cuarto.|À neuf heures et quart.|A las nueve y cuarto.|Contá a qué hora entrás y salís del trabajo.
+Rutina diaria|En los verbos pronominales el pronombre cambia con el sujeto. Je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent. Usá puis para encadenar acciones.|Je me réveille tôt.|Me despierto temprano.|Je prends une douche.|Me ducho.|Puis je prends le petit déjeuner.|Después desayuno.|Je me couche tard.|Me acuesto tarde.|Narrá tu rutina con tres horarios.
+Gustos y negación|Para negar, rodeá el verbo con ne y pas. Ne se acorta a n’ ante vocal. Para gustos generales usá le, la, l’ o les. También podés usar aimer seguido de infinitivo.|J’aime la musique.|Me gusta la música.|Je n’aime pas le café.|No me gusta el café.|Tu aimes voyager ?|¿Te gusta viajar?|Je préfère jouer du piano.|Prefiero tocar el piano.|Mencioná dos gustos y una actividad que no te guste.
+La casa y los objetos|Un y une presentan algo nuevo, des indica varios. Le, la, l’ y les identifican algo conocido. Il y a sirve para singular y plural.|Il y a une cuisine.|Hay una cocina.|Le salon est grand.|El salón es grande.|Les clés sont sur la table.|Las llaves están sobre la mesa.|Le sac est sous le lit.|El bolso está debajo de la cama.|Describí tu dormitorio y ubicá dos objetos.
+Buscar alquiler|Est-ce que convierte una afirmación en pregunta sin cambiar el orden. Para pedir datos concretos agregá où, quand, comment o combien al principio.|L’appartement est libre ?|¿Está disponible el departamento?|Quel est le loyer ?|¿Cuánto cuesta el alquiler?|Est-ce que les charges sont comprises ?|¿Están incluidos los gastos?|Quand puis-je visiter le studio ?|¿Cuándo puedo visitar el estudio?|Escribí un mensaje consultando precio y disponibilidad.
+En el barrio|À + le se convierte en au, à + les en aux. De + le da du y de + les da des. Con la se mantienen separadas.|Où est la gare ?|¿Dónde está la estación?|Je vais au marché.|Voy al mercado.|La banque est près du parc.|El banco está cerca del parque.|La poste est en face de la mairie.|El correo está frente al ayuntamiento.|Ubicá tres lugares de tu barrio.
+Pedir indicaciones|El imperativo omite el sujeto. Para dirigirte a alguien de usted usá la forma de vous, como tournez. Con amigos se dice tourne.|Allez tout droit.|Siga recto.|Tournez à gauche.|Gire a la izquierda.|Prenez la première rue à droite.|Tome la primera calle a la derecha.|Traversez la place.|Cruce la plaza.|Guiá a un turista hasta la estación.
+Alimentos y cantidades|Para cantidades sin precisar usá du, de la, de l’ o des. Después de una medida o una negación corriente usá de o d’.|Je mange du pain.|Como pan.|Je bois de l’eau.|Bebo agua.|Un kilo de pommes.|Un kilo de manzanas.|Je ne prends pas de sucre.|No tomo azúcar.|Prepará una lista de compras con cantidades.
+En el café|Je voudrais suaviza un pedido. Para pedir algo entre varias personas usá nous voudrions. S’il vous plaît y merci completan el intercambio.|Je voudrais un café.|Quisiera un café.|Sur place ou à emporter ?|¿Para tomar acá o para llevar?|Sur place, merci.|Para tomar acá, gracias.|L’addition, s’il vous plaît.|La cuenta, por favor.|Pedí una bebida, elegí dónde tomarla y pedí la cuenta.
+Precios y pagos|Las decenas son vingt, trente, quarante, cinquante, soixante. En Francia siguen soixante-dix, quatre-vingts y quatre-vingt-dix. En Ginebra vas a oír septante y nonante para 70 y 90. Cent es cien, mille es mil.|Ça coûte combien ?|¿Cuánto cuesta?|Ça fait vingt et un euros.|Son veintiún euros.|C’est quatre-vingt-dix francs.|Son noventa francos.|Je peux payer par carte ?|¿Puedo pagar con tarjeta?|Preguntá el precio y decí 35, 70 y 90 en voz alta.
+Ropa y colores|Para señalar usá ce con masculino, cet ante vocal masculina, cette con femenino y ces en plural. Quel, quelle, quels y quelles también concuerdan.|J’aime cette veste.|Me gusta esta chaqueta.|Quelle taille faites-vous ?|¿Qué talle usa?|Je cherche un pantalon noir.|Busco un pantalón negro.|Je peux essayer ces chaussures ?|¿Puedo probarme estos zapatos?|Pedí probarte una prenda y especificá el color.
+Transporte cotidiano|Aller se conjuga vais, vas, va, allons, allez, vont. Usá en para tren, auto o autobús y à para pie o bicicleta.|Je vais à Genève.|Voy a Ginebra.|Nous allons en train à Genève.|Vamos en tren a Ginebra.|Je vais au travail à pied.|Voy al trabajo a pie.|Vous allez où ?|¿Adónde va?|Explicá cómo vas de casa al trabajo.
+Comprar un billete|Prendre se conjuga prends, prends, prend, prenons, prenez, prennent. Pour indica destino y de indica procedencia.|Un aller-retour pour Genève, s’il vous plaît.|Un pasaje de ida y vuelta a Ginebra, por favor.|À quelle heure part le train ?|¿A qué hora sale el tren?|Sur quelle voie ?|¿En qué vía?|Je descends à Annemasse.|Me bajo en Annemasse.|Comprá un billete y preguntá la hora y la vía.
+Tiempo y estaciones|Usá il fait con frío o calor, il y a con sol o viento. Las estaciones llevan en, salvo au printemps. Faire cambia a fais, fais, fait, faisons, faites, font.|Quel temps fait-il ?|¿Qué tiempo hace?|Il fait froid en hiver.|Hace frío en invierno.|Il pleut aujourd’hui.|Hoy llueve.|Il y a du soleil.|Hay sol.|Describí el tiempo actual y el de tu estación favorita.
+Planes e invitaciones|El futuro próximo se forma con aller en presente más infinitivo. Para rechazar, negá aller. On con verbo singular puede significar nosotros.|On va sortir demain.|Vamos a salir mañana.|Tu veux venir ?|¿Querés venir?|Avec plaisir !|¡Con mucho gusto!|Je ne vais pas pouvoir venir.|No voy a poder ir.|Invitá a un amigo y acordá hora y lugar.
+El cuerpo y la salud|Avoir mal à indica dolor. Combiná à con el artículo de la parte del cuerpo. J’ai mal au dos, à la gorge, aux pieds.|J’ai mal à la tête.|Me duele la cabeza.|Je suis fatigué.|Estoy cansado.|Depuis quand ?|¿Desde cuándo?|Depuis hier.|Desde ayer.|Explicá una molestia ficticia y cuándo empezó.
+Citas y llamadas|Pouvoir expresa posibilidad y devoir obligación. Je peux, vous pouvez, je dois, vous devez. El verbo que sigue queda en infinitivo.|Je voudrais prendre rendez-vous.|Quisiera pedir una cita.|Vous pouvez venir mardi ?|¿Puede venir el martes?|Je dois travailler.|Tengo que trabajar.|Je suis libre mercredi.|Estoy libre el miércoles.|Pedí una cita y proponé otro día.
+En la recepción|Para confirmar una reserva usá vous. Votre acompaña un sustantivo singular y vos uno plural. Para preguntar por algo concreto usá quel o quelle.|Bienvenue à l’hôtel !|¡Bienvenido al hotel!|Vous avez une réservation ?|¿Tiene una reserva?|À quel nom ?|¿A qué nombre?|Voici votre clé.|Aquí tiene su llave.|Recibí a una pareja, verificá la reserva y entregá la llave.
+Resolver problemas|Ne… plus significa «ya no» y ne… jamais significa «nunca». Para ofrecer ayuda usá je vais seguido de una acción.|La clé ne marche plus.|La llave ya no funciona.|Je suis désolé.|Lo siento.|Je vais vérifier.|Voy a comprobarlo.|Un instant, s’il vous plaît.|Un momento, por favor.|Respondé a un huésped cuya llave no funciona.
+Contar lo que hiciste|Para contar algo terminado usá el passé composé. Con muchos verbos se forma con avoir en presente y el participio. Parler da parlé, finir da fini y prendre da pris.|Hier, j’ai travaillé.|Ayer trabajé.|J’ai fini à six heures.|Terminé a las seis.|Nous avons pris le train.|Tomamos el tren.|Je n’ai pas compris.|No entendí.|Contá tres cosas que hiciste ayer.
+Llegadas y salidas|Aller, venir, arriver y partir usan être en passé composé. El participio concuerda con el sujeto. Il est allé, elle est allée, ils sont allés, elles sont allées.|Je suis arrivé hier.|Llegué ayer (masculino).|Elle est partie ce matin.|Ella se fue esta mañana.|Ils sont venus en voiture.|Vinieron en auto.|Nous sommes allés au lac.|Fuimos al lago.|Contá un viaje indicando cuándo llegaste y cómo volviste.
+Escribir un mensaje|Abrí con Bonjour, explicá el motivo y cerrá con Cordialement en un correo formal. Uní ideas con et, mais y parce que.|Je vous écris pour confirmer ma visite.|Le escribo para confirmar mi visita.|Je suis disponible jeudi.|Estoy disponible el jueves.|Merci pour votre réponse.|Gracias por su respuesta.|Cordialement, Pablo.|Saludos cordiales, Pablo.|Escribí un correo de 30 palabras para confirmar una visita y pedir la dirección.
+Desafío final en Ginebra|Leé este mensaje y prepará tu respuesta. «Bonjour Pablo, votre entretien est vendredi à dix heures à Genève. Merci de confirmer votre présence et de préciser comment vous allez venir.» Identificá día, hora y lugar antes de seguir.|Je confirme ma présence vendredi.|Confirmo mi asistencia el viernes.|Je vais venir en train.|Voy a ir en tren.|J’habite à Annemasse.|Vivo en Annemasse.|Je parle trois langues.|Hablo tres idiomas.|Respondé el correo con la hora y el transporte. Después presentate durante un minuto y simulá un check-in.`.split('\n').map(x=>x.split('|')),units=['Primeros pasos','Mi entorno','El día a día','Casa y ciudad','Comer y comprar','Viajes y planes','Servicios y hotel','Pasado y repaso'], $=s=>document.querySelector(s)
+let state={i:0,done:[],notes:{}},page=0,questions=[],k,score,miss
+let current,session,dirty=false,busy=false,version=0
+let u=Math.floor(state.i/4)
+function save(){
+ if(!current)return
+ dirty=true;version++
+ try{localStorage.setItem('pending-'+current.id,JSON.stringify(state))}catch{}
+ syncLabel.textContent='Guardando…'
+ clearTimeout(save.timer);save.timer=setTimeout(sync,350)
+}
+const art=`<svg viewBox="0 0 400 260" aria-hidden="true"><circle cx="275" cy="107" r="71" fill="#ff9976"/><path fill="white" d="M30 86q4-12 24-12q19-39 48 0q22-4 31 12M280 51q3-7 14-8q19-32 38 0q18-2 24 8"/><path d="M127 39q8 0 11 6q4-6 11-6m-45 14q6 0 9 4q4-4 9-4" stroke="#244283" fill="none"/><path fill="#9cbbef" d="M0 260V221h27v-34h45v-21h31v30h50v-40h32v41h121v-33h30v-20h34v35h30v81"/><g fill="#193f95"><path fill-rule="evenodd" d="M215 14h3l4 57q10 99 73 171h-37q-39-83-82 0h-37q65-85 72-171zm2 78-13 59h26zm-15 70-15 40q30-24 61 0l-16-40z"/><path d="M193 147h48v8h-48zm-16 36h80v9h-80zm32-126h16v8h-16z"/></g><defs><pattern id="town" width="66" height="100" patternUnits="userSpaceOnUse"><path fill="#fff0cf" d="M0 20h64v80H0z"/><path fill="#3261c3" d="M0 21 9 1h45l11 20M15 32h7v14h-7zm23 0h7v14h-7zM15 56h7v14h-7zm23 0h7v14h-7z"/></pattern></defs><path fill="url(#town)" d="M0 200h132v60H0zm264 0h136v60H264z"/><path fill="#234da7" d="M0 260q30-55 65-21q20-56 69-10q36-13 67 31m49 0q23-45 58-23q12-35 38-30q-6-50 54-46v99"/></svg>`
+function side(){
+$('aside').innerHTML='<button class=line onclick="$(\'aside\').classList.toggle(\'open\')">Francés A1 ▾ <small>'+state.done.length+' / 32 clases</small></button><div class=meter><div style="width:'+state.done.length*100/32+'%"></div></div><div id=units>'+units.map((name,j)=>`<button class="unit ${j===u?'active':''}" onclick="u=u===${j}?-1:${j};side()"><i>0${j+1}</i>${name}<span>${j===u?'−':'+'}</span></button>`+(u===j?lessons.slice(j*4,j*4+4).map(([t],n)=>{let i=j*4+n;return `<button class="sub ${i===state.i?'on':''}" onclick="go(${i})">${state.done.includes(i)?'✓':'○'}　${i+1}. ${t}</button>`}).join(''):'')).join('')+'</div>'}
+function go(i){state.i=i;u=i>>2;save();$('aside').classList.remove('open');show(0)}
+const synth=window.speechSynthesis
+let requestNumber=0
+function frenchVoices(){
+ const rank=v=>['fr-fr','fr-ch','fr-be','fr'].indexOf(v.lang.toLowerCase().replace('_','-'))
+ const priority=v=>{const n=rank(v);return n<0?4:n}
+ return (synth?.getVoices()||[]).filter(v=>/^fr([-_]|$)/i.test(v.lang)).sort((a,b)=>priority(a)-priority(b))
+}
+const audioPanel=document.createElement('div')
+audioPanel.style='max-width:1260px;margin:16px auto -14px;padding:0 4%;font-size:14px'
+audioPanel.innerHTML='<label>Voz francesa <select style="max-width:70%;padding:7px;border:1px solid #dde4ef;border-radius:8px;color:#204aba"></select></label> <span role="status"></span>'
+$('main').before(audioPanel)
+const picker=audioPanel.querySelector('select'),statusAudio=audioPanel.querySelector('span')
+function refreshVoices(){
+ const voices=frenchVoices()
+ picker.replaceChildren(...voices.map(v=>new Option(v.name+' · '+v.lang,v.voiceURI)))
+ if(!voices.length)picker.add(new Option('Sin voz francesa disponible',''))
+ picker.disabled=!voices.length
+ if(voices.some(v=>v.voiceURI===state.voice))picker.value=state.voice
+ if(voices.length)statusAudio.textContent=''
+ return voices.find(v=>v.voiceURI===picker.value)
+}
+picker.onchange=()=>{state.voice=picker.value;save();synth.cancel()}
+synth?.addEventListener('voiceschanged',refreshVoices)
+refreshVoices()
+async function say(i,n){
+ const id=++requestNumber
+ if(!synth)return alert('Este navegador no admite la lectura en voz alta.')
+ synth.cancel()
+ let voice=refreshVoices()
+ if(!voice){
+  statusAudio.textContent='Buscando voces francesas…'
+  for(let t=0;t<10&&!voice;t++){
+   await new Promise(resolve=>setTimeout(resolve,150))
+   if(id!==requestNumber)return
+   voice=refreshVoices()
+  }
+ }
+ if(!voice){
+  statusAudio.textContent=''
+  return alert('No se detectó una voz francesa. En Windows, buscá «Agregar voces» en Configuración, instalá Francés (Francia) para texto a voz y reiniciá el navegador.')
+ }
+ const a=new SpeechSynthesisUtterance(lessons[i][n])
+ a.voice=voice
+ a.lang=voice.lang.replace('_','-')
+ a.rate=.82
+ a.onerror=e=>{if(id===requestNumber&&!['interrupted','canceled'].includes(e.error))alert('No se pudo reproducir esta voz. Elegí otra voz francesa o instalá una en tu dispositivo.')}
+ synth.speak(a)
+}
+function sound(i,n){return `<button class=sound aria-label="Escuchar en francés" onclick="say(${i},${n})"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>`}
+const view=h=>{$('section').innerHTML=h;scrollTo(0,0)}
+function rows(i){return [2,4,6,8].map(n=>`<div class=row>${sound(i,n)}<div><strong lang=fr>${lessons[i][n]}</strong><small>${lessons[i][n+1]}</small></div></div>`).join('')}
+function show(p){page=p;side();$('nav').innerHTML=['Mi curso','Vocabulario','Evaluación A1'].map((s,j)=>`<button class="${p===j?'on':''}" onclick="show(${j})">${s}</button>`).join('')
+let i=state.i,l=lessons[i]
+if(p===1){view('<article><h2>Vocabulario · 128 expresiones</h2><input placeholder="Buscar en francés o español" oninput="filterRows(this.value)"><div id=list></div></article>');filterRows('');return}
+if(p===2)return view('<article><h2>Evaluación A1</h2><p>Mejor resultado: '+(state.best||0)+'/16. 16 preguntas, dos por unidad. Practicá comprensión y escritura. Objetivo orientativo de 13 aciertos. Podés repetir la prueba con otras frases.</p><button class=primary onclick="start(true)">Empezar evaluación →</button></article>')
+view(`<div class=hero>${art}<div><span class=tag>UNIDAD 0${(i>>2)+1}　·　CLASE ${i+1}</span><h1>${l[0]}</h1><button class=primary onclick="start(false)">${state.done.includes(i)?'Repasar':'Practicar'}　→</button></div></div><article><div class=line><h2>Frases clave</h2><small>Francés / Español</small></div>${rows(i)}<div class=note><b>Cómo se usa</b><br>${l[1]}</div><div class=line><button onclick="go(${i-1})" ${i?'':'disabled'}>← Anterior</button><button class=primary onclick="start(false)">Practicar →</button></div></article>`)}
+const norm=s=>s.toLowerCase().replace(/[.,!?¿¡’'\s-]/g,'')
+function filterRows(q){$('#list').innerHTML=lessons.map((l,i)=>l.slice(2,10).some(x=>norm(x).includes(norm(q)))?`<button onclick="go(${i})">${i+1}. ${l[0]} ↗</button>`+rows(i):'').join('')||'Sin resultados'}
+function mix(a){for(let j=a.length-1;j;j--){let n=Math.floor(Math.random()*(j+1));[a[j],a[n]]=[a[n],a[j]]}return a}
+function start(ex){questions=ex?units.flatMap((_,j)=>mix([0,1,2,3]).slice(0,2).map((m,n)=>[4*j+m,mix([2,4,6,8])[0],n?2:0])):mix([2,4,6,8]).map((x,j)=>[state.i,x,j%2]).concat([[state.i,2,2],[state.i,6,2]]);k=score=0;miss=[];ask()}
+function ask(){if(k===questions.length)return finish()
+let [i,n,t]=questions[k],l=lessons[i]
+view(`<article><div class=line><span class=tag>PREGUNTA ${k+1} DE ${questions.length}</span><button onclick="show(page)">Salir ×</button></div><div class=meter><div style="width:${100*k/questions.length}%"></div></div><p>${['Elegí la traducción al español','Elegí la expresión en francés','Escribí en francés. Podés escuchar una pista.'][t]}</p><div class=row>${t!==1?sound(i,n):''}<strong>${l[n+(t?1:0)]}</strong></div><div id=answers>${t===2?'<form onsubmit="check(this.elements[0].value);return false"><input required autocomplete=off placeholder="Tu respuesta" lang=fr><button class=primary>Comprobar</button></form>':mix([2,4,6,8]).map(m=>`<button class=choice onclick="check(this.textContent)">${l[m+(t?0:1)]}</button>`).join('')}</div><div id=feedback role=status></div></article>`)}
+function check(v){let [i,n,t]=questions[k],l=lessons[i],ok=norm(v)===norm(l[n+(t?0:1)]);if(ok)score++;else miss.push(i);$('#answers').inert=true;$('#feedback').innerHTML=(ok?'<b style="color:green">¡Muy bien!</b>':'Revisá la respuesta modelo')+'<p>'+l[n]+' · '+l[n+1]+'</p><button class=primary onclick="k++;ask()">Continuar →</button>'}
+function finish(){if(page===2){state.best=Math.max(state.best||0,score);save()}let i=state.i,pass=score>=(page?13:5)
+view(`<article><h2>${pass?'Bravo !':'Seguí practicando'} · ${score} / ${k}</h2>${[...new Set(miss)].map(j=>`<p>Clase ${j+1} · ${lessons[j][1]}</p>`).join('')}<button class=chip onclick="start(page===2)">Repetir</button> <button onclick="show(0)">Volver al curso</button></article>`+(page?'':`<article><h2>Tu turno</h2><p>${lessons[i][10]}</p><textarea placeholder="Escribí tu versión y leela en voz alta…" oninput="state.notes[state.i]=this.value;localStorage.setItem('notes-'+current.id,JSON.stringify(state.notes))"></textarea><p>Compará tu respuesta con las frases de la clase. Revisá el verbo, el vocabulario y la pronunciación. Las notas quedan en este dispositivo. Esta parte es de autoevaluación.</p>${pass?'<button class=primary onclick="complete()">Completar y continuar →</button>':'Con 5 aciertos podés completar la clase.'}</article>`));if(!page)$('textarea').value=state.notes[i]||''}
+function complete(){let i=state.i;if(!state.done.includes(i))state.done.push(i);save();if(i===31)show(2);else go(i+1)}
+const syncLabel=document.createElement('small')
+audioPanel.append(' · ',syncLabel)
+const gate=document.createElement('dialog')
+gate.style='border:0;border-radius:20px;padding:32px;width:min(400px,94%);color:#16284b'
+document.body.append(gate)
+const hash=new URLSearchParams(location.hash.slice(1)),invite=hash.get('invite_token'),recover=hash.get('recovery_token')
+if(invite||recover)history.replaceState(null,'',location.pathname)
+gate.innerHTML='<b class="logo">Bonjour</b><p>Francés A1 · Acceso personal</p><form>'+(invite||recover?'':'<label>Correo electrónico<input name=email autocomplete=username type=email required></label>')+'<label>'+(invite||recover?'Elegí una contraseña de 10 caracteres o más':'Contraseña')+'<input name=pass type=password autocomplete="'+(invite||recover?'new-password':'current-password')+'" required minlength="'+(invite||recover?10:1)+'"></label><button class=primary>'+(invite||recover?'Guardar contraseña':'Entrar')+'</button></form><p role=status></p>'
+gate.oncancel=e=>e.preventDefault()
+gate.showModal()
+const form=gate.querySelector('form'),msg=gate.querySelector('[role=status]')
+if(invite||recover){
+ const back=document.createElement('a')
+ back.href=location.pathname
+ back.textContent='Volver al inicio de sesión'
+ gate.append(back)
+}else{
+ const reset=document.createElement('button')
+ reset.type='button'
+ reset.textContent='Olvidé mi contraseña'
+ reset.style='color:#254693;background:transparent;border:0;text-decoration:underline;padding:12px 0;cursor:pointer'
+ form.after(reset)
+ reset.onclick=async()=>{
+  const email=form.elements.email
+  if(!email.reportValidity())return
+  reset.disabled=true
+  msg.textContent='Solicitando enlace…'
+  try{
+   await api('recover',{email:email.value.trim().toLowerCase()})
+   msg.textContent='Si el correo está registrado, recibirás un enlace para elegir otra contraseña. Revisá también la carpeta de spam.'
+  }catch(e){msg.textContent=e.message==='429'?'Esperá unos minutos antes de pedir otro enlace.':'No se pudo solicitar el enlace. Revisá la conexión o pedí el restablecimiento desde Netlify Identity.'}
+  finally{reset.disabled=false}
+ }
+ form.elements.email.placeholder='Correo de la invitación'
+}
+async function api(path,body,token){
+ const headers={}
+ if(token)headers.Authorization='Bearer '+token
+ const encoded=body instanceof URLSearchParams
+ if(body)headers['Content-Type']=encoded?'application/x-www-form-urlencoded':'application/json'
+ const r=await fetch('/.netlify/identity/'+path,{method:body?(path==='user'?'PUT':'POST'):'GET',headers,body:encoded?body:JSON.stringify(body),cache:'no-store',keepalive:true})
+ if(!r.ok)throw Error(r.status)
+ const result=await r.text()
+ return result?JSON.parse(result):{}
+}
+async function profile(body){
+ try{return await api('user',body,session.access_token)}
+ catch(e){
+ if(e.message!=='401')throw e
+ session=await api('token',new URLSearchParams({grant_type:'refresh_token',refresh_token:session.refresh_token}))
+ return api('user',body,session.access_token)
+ }}
+async function sync(){
+ if(!dirty||busy||!current)return
+ busy=true
+ const v=version
+ try{
+ const remote=(await profile()).user_metadata?.bonjourA1||{}
+ state.done=[...new Set([...(remote.done||[]),...state.done])]
+ const {i,done,voice,best}=state
+ state.best=Math.max(best||0,remote.best||0)
+ await profile({data:{bonjourA1:{i,done,voice,best:state.best}}})
+ if(v===version){
+ dirty=false;syncLabel.textContent='Progreso sincronizado'
+ try{localStorage.removeItem('pending-'+current.id)}catch{}
+ side()
+ }
+ }catch{syncLabel.textContent='Sin sincronizar · Reintentando…'}
+ finally{busy=false;if(dirty)setTimeout(sync,v===version?6000:0)}
+}
+window.addEventListener('online',sync)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)sync()})
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=true}}
+form.onsubmit=async e=>{
+ let stage='login'
+ e.preventDefault();const btn=form.querySelector('button');btn.disabled=true;msg.textContent='Conectando…'
+ try{
+ const password=form.elements.pass.value
+ if(invite||recover){
+ session=await api('verify',{type:invite?'signup':'recovery',token:invite||recover,password})
+ if(recover){stage='password';await profile({password})}
+ }else session=await api('token',new URLSearchParams({grant_type:'password',username:form.elements.email.value.trim().toLowerCase(),password}))
+ stage='profile'
+ current=await profile()
+ const data=current.user_metadata?.bonjourA1||{}
+ let pending
+ try{pending=JSON.parse(localStorage.getItem('pending-'+current.id));state.notes=JSON.parse(localStorage.getItem('notes-'+current.id))||{}}catch{}
+ const last=pending||data
+ state.i=Number.isInteger(last.i)&&lessons[last.i]?last.i:0
+ state.done=[...new Set([...(data.done||[]),...(last.done||[])])].filter(x=>Number.isInteger(x)&&lessons[x])
+ state.voice=last.voice;state.best=Math.max(data.best||0,last.best||0)
+ u=state.i>>2;refreshVoices();form.reset();gate.close()
+ syncLabel.textContent='Sesión iniciada'
+ $('#avatar').outerHTML='<button id="logout">Salir</button>'
+ $('#logout').onclick=async()=>{await sync();if(dirty)return alert('Esperá a que termine la sincronización.');try{await api('logout',{},session.access_token)}catch{}location.reload()}
+ show(0);if(pending)save()
+ }catch(err){
+ msg.textContent=stage==='profile'?'Acceso aceptado. No se pudo cargar el perfil. Recargá la página e intentá entrar de nuevo.':
+ stage==='password'?'No se pudo guardar la contraseña. Solicitá otro enlace desde el inicio de sesión.':
+ err.message==='429'?'Demasiados intentos. Esperá unos minutos.':
+ err instanceof TypeError?'No se pudo conectar con Netlify. Revisá la conexión.':
+ invite||recover?'No se pudo validar el enlace. Si ya lo usaste, volvé al inicio de sesión y entrá con tu correo.':
+ ['400','401','403'].includes(err.message)?'Netlify rechazó el acceso. Usá el correo de la invitación o recuperá tu contraseña.':
+ 'No se pudo iniciar sesión. Revisá la configuración de Netlify Identity.'
+ }
+ finally{btn.disabled=false}
+}
+</script></html>
